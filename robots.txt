@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Demo is noindex via HTML meta.
