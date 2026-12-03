@@ -1,1 +1,38 @@
-All seven SVG illustrations and the logo in this package are original programmatically drawn demo assets. They are not photographs of a real gym or actual trainers. Replace with owner-authorized photographs in live customer sites. No external image service required.
+V2 stock imagery — Pexels License, not public domain. https://www.pexels.com/license/
+Stock photos illustrate training only; no real affiliation or endorsement is claimed. Replace with client-owned photos before commercial live use.
+Remote CDN sources; actual image bytes could not be downloaded in build environment.
+
+hero: Gym interior
+https://www.pexels.com/photo/modern-gym-interior-with-fitness-equipment-29149073/
+https://images.pexels.com/photos/29149073/pexels-photo-29149073.jpeg?auto=compress&cs=tinysrgb&w=1600
+strength: Barbell strength training
+https://www.pexels.com/photo/man-lifting-barbell-at-gym-15596429/
+https://images.pexels.com/photos/15596429/pexels-photo-15596429.jpeg?auto=compress&cs=tinysrgb&w=900
+cardio: Treadmill cardio
+https://www.pexels.com/photo/athletic-professional-trainer-walking-on-treadmill-6455850/
+https://images.pexels.com/photos/6455850/pexels-photo-6455850.jpeg?auto=compress&cs=tinysrgb&w=900
+coach: Guided dumbbell training
+https://www.pexels.com/photo/man-and-woman-during-gym-workout-4854266/
+https://images.pexels.com/photos/4854266/pexels-photo-4854266.jpeg?auto=compress&cs=tinysrgb&w=900
+functional: Battle ropes
+https://www.pexels.com/photo/a-woman-exercising-with-battle-ropes-in-gym-6551174/
+https://images.pexels.com/photos/6551174/pexels-photo-6551174.jpeg?auto=compress&cs=tinysrgb&w=900
+group: Group workout
+https://www.pexels.com/photo/people-standing-on-a-yoga-mat-exercising-with-dumbbells-6339487/
+https://images.pexels.com/photos/6339487/pexels-photo-6339487.jpeg?auto=compress&cs=tinysrgb&w=900
+beginner: Trainer-led machine orientation
+https://www.pexels.com/photo/personal-trainer-assisting-client-on-gym-machine-30428668/
+https://images.pexels.com/photos/30428668/pexels-photo-30428668.jpeg?auto=compress&cs=tinysrgb&w=900
+gallerycardio: Cardio equipment
+https://www.pexels.com/photo/interior-of-modern-fitness-club-with-various-machines-and-equipment-7031705/
+https://images.pexels.com/photos/7031705/pexels-photo-7031705.jpeg?auto=compress&cs=tinysrgb&w=900
+galleryweights: Dumbbell rack
+https://www.pexels.com/photo/dumbbells-placed-on-rack-in-gym-4959805/
+https://images.pexels.com/photos/4959805/pexels-photo-4959805.jpeg?auto=compress&cs=tinysrgb&w=900
+galleryfloor: Fitness floor
+https://www.pexels.com/photo/modern-indoor-gym-with-cardio-equipment-34761566/
+https://images.pexels.com/photos/34761566/pexels-photo-34761566.jpeg?auto=compress&cs=tinysrgb&w=900
+coach2: Functional coaching
+https://www.pexels.com/photo/young-male-couch-helping-black-woman-doing-battle-rope-training-in-gym-6455806/
+https://images.pexels.com/photos/6455806/pexels-photo-6455806.jpeg?auto=compress&cs=tinysrgb&w=900
+Original Iron Pulse logo designed for this fictional demo.

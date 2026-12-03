@@ -3,19 +3,19 @@ window.GYM_CONFIG = {
   "name": "Iron Pulse Fitness",
   "shortName": "IRON PULSE",
   "tagline": "BUILD STRENGTH. BUILD YOURSELF.",
-  "taglineBn": "শক্তি গড়ো। নিজেকে গড়ো।",
+  "taglineBn": "BUILD STRENGTH. BUILD YOURSELF.",
   "description": "Your space to get stronger. Modern training, supportive coaches and a community that moves with you.",
-  "descriptionBn": "নিজের শক্তি ও ফিটনেস গড়ে তোলার জায়গা। প্রশিক্ষক ও সহায়ক পরিবেশ।",
+  "descriptionBn": "নিজের Fitness Journey শুরু করুন। Modern equipment, supportive coaches আর আপনার নিজের গতিতে training করার সুযোগ।",
   "theme": "lime",
   "logo": "assets/images/logo.svg",
-  "hero": "assets/images/hero.svg",
+  "hero": "https://images.pexels.com/photos/29149073/pexels-photo-29149073.jpeg?auto=compress&cs=tinysrgb&w=1600",
   "phone": "",
   "whatsapp": "",
   "email": "",
-  "address": "24 Forge Avenue, Kolkata, West Bengal 700000 (fictional demo address)",
-  "mapsUrl": "",
-  "mapEmbed": "",
-  "siteUrl": "",
+  "address": "Demo location: Victoria Memorial area, 1 Queens Way, Kolkata 700071, West Bengal (not a real gym address)",
+  "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Victoria%20Memorial%2C%20Kolkata",
+  "mapEmbed": "https://www.google.com/maps?q=Victoria%20Memorial%2C%20Kolkata&z=15&output=embed",
+  "siteUrl": "https://joy-377.github.io/iron-pulse-gym/",
   "sheetUrl": "",
   "social": {
     "instagram": "",
@@ -89,76 +89,88 @@ window.GYM_CONFIG = {
     {
       "name": "Strength training",
       "description": "Free weights, resistance machines and guided technique.",
-      "image": "assets/images/strength.svg"
+      "image": "https://images.pexels.com/photos/15596429/pexels-photo-15596429.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "nameBn": "Strength training",
+      "descriptionBn": "Free weights ও resistance machines দিয়ে proper technique-এ strength training করুন।"
     },
     {
       "name": "Cardio & endurance",
       "description": "Build cardiovascular fitness at your own pace.",
-      "image": "assets/images/cardio.svg"
+      "image": "https://images.pexels.com/photos/6455850/pexels-photo-6455850.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "nameBn": "Cardio & endurance",
+      "descriptionBn": "Treadmill ও cardio workout দিয়ে নিজের pace-এ fitness উন্নত করুন।"
     },
     {
       "name": "Personal training",
       "description": "Individual coaching and a plan tailored to your goals.",
-      "image": "assets/images/coach.svg"
+      "image": "https://images.pexels.com/photos/4854266/pexels-photo-4854266.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "nameBn": "Personal training",
+      "descriptionBn": "আপনার fitness goal অনুযায়ী individual coaching-এর সুযোগ।"
     },
     {
       "name": "Functional fitness",
       "description": "Movement, mobility and conditioning.",
-      "image": "assets/images/functional.svg"
+      "image": "https://images.pexels.com/photos/6551174/pexels-photo-6551174.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "nameBn": "Functional fitness",
+      "descriptionBn": "Mobility, conditioning ও functional movement নিয়ে training।"
     },
     {
       "name": "Beginner orientation",
       "description": "Learn safe equipment use and build confidence.",
-      "image": "assets/images/coach.svg"
+      "image": "https://images.pexels.com/photos/30428668/pexels-photo-30428668.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "nameBn": "Beginner orientation",
+      "descriptionBn": "নতুনদের জন্য safe equipment use ও trainer guidance।"
     },
     {
       "name": "Group workouts",
       "description": "Trainer-led sessions in a supportive setting.",
-      "image": "assets/images/functional.svg"
+      "image": "https://images.pexels.com/photos/6339487/pexels-photo-6339487.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "nameBn": "Group workouts",
+      "descriptionBn": "Group workout-এ supportive environment-এ একসঙ্গে training করুন।"
     }
   ],
   "trainers": [
     {
-      "name": "Coach Ayan (demo)",
+      "name": "Strength coach (sample)",
       "role": "Strength coach",
       "experience": "5 years (sample)",
-      "qualifications": "Sample profile; qualifications to be verified",
-      "image": "assets/images/coach.svg",
+      "qualifications": "Illustrative coaching photo; not an actual staff member. Replace with verified trainer details.",
+      "image": "https://images.pexels.com/photos/4854266/pexels-photo-4854266.jpeg?auto=compress&cs=tinysrgb&w=900",
       "instagram": ""
     },
     {
-      "name": "Coach Riya (demo)",
+      "name": "Fitness coach (sample)",
       "role": "Fitness coach",
       "experience": "4 years (sample)",
-      "qualifications": "Sample profile; qualifications to be verified",
-      "image": "assets/images/functional.svg",
+      "qualifications": "Illustrative coaching photo; not an actual staff member. Replace with verified trainer details.",
+      "image": "https://images.pexels.com/photos/6455806/pexels-photo-6455806.jpeg?auto=compress&cs=tinysrgb&w=900",
       "instagram": ""
     }
   ],
   "gallery": [
     {
-      "title": "Training floor",
-      "image": "assets/images/hero.svg"
+      "title": "Training floor · stock photo",
+      "image": "https://images.pexels.com/photos/29149073/pexels-photo-29149073.jpeg?auto=compress&cs=tinysrgb&w=1600"
     },
     {
-      "title": "Strength zone",
-      "image": "assets/images/strength.svg"
+      "title": "Free weights · stock photo",
+      "image": "https://images.pexels.com/photos/4959805/pexels-photo-4959805.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     {
-      "title": "Cardio zone",
-      "image": "assets/images/cardio.svg"
+      "title": "Cardio zone · stock photo",
+      "image": "https://images.pexels.com/photos/7031705/pexels-photo-7031705.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     {
-      "title": "Functional area",
-      "image": "assets/images/functional.svg"
+      "title": "Functional workout · stock photo",
+      "image": "https://images.pexels.com/photos/6551174/pexels-photo-6551174.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     {
-      "title": "Coaching area",
-      "image": "assets/images/coach.svg"
+      "title": "Coaching · stock photo",
+      "image": "https://images.pexels.com/photos/4854266/pexels-photo-4854266.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     {
-      "title": "Equipment detail",
-      "image": "assets/images/gallery.svg"
+      "title": "Fitness floor · stock photo",
+      "image": "https://images.pexels.com/photos/34761566/pexels-photo-34761566.jpeg?auto=compress&cs=tinysrgb&w=900"
     }
   ],
   "facilities": [
@@ -301,31 +313,45 @@ window.GYM_CONFIG = {
   "faq": [
     {
       "q": "Can beginners join?",
-      "a": "Yes. Ask about supervised orientation and trainer guidance."
+      "a": "Yes. Ask about supervised orientation and trainer guidance.",
+      "qBn": "Beginner হলে কি Gym join করতে পারব?",
+      "aBn": "হ্যাঁ। Beginner orientation ও supervised training সম্পর্কে gym-এর সঙ্গে কথা বলুন।"
     },
     {
       "q": "Is the gym unisex?",
-      "a": "This demo shows a unisex gym. Confirm the actual admission policy."
+      "a": "This demo shows a unisex gym. Confirm the actual admission policy.",
+      "qBn": "Gym কি unisex?",
+      "aBn": "Demo-তে unisex gym দেখানো হয়েছে। Actual admission policy gym-এর কাছে জেনে নিন।"
     },
     {
       "q": "Is personal training included?",
-      "a": "Personal training availability and additional fees must be confirmed."
+      "a": "Personal training availability and additional fees must be confirmed.",
+      "qBn": "Personal Training কি membership-এ included?",
+      "aBn": "Personal Training available কি না এবং extra fees কত, gym-এর কাছে confirm করুন।"
     },
     {
       "q": "Can I visit before joining?",
-      "a": "Send a visit request. The gym will confirm the time."
+      "a": "Send a visit request. The gym will confirm the time.",
+      "qBn": "Join করার আগে Gym visit করা যাবে?",
+      "aBn": "Visit request পাঠান। Gym আপনার preferred time confirm করবে।"
     },
     {
       "q": "Can under-18s join?",
-      "a": "Ask about the gym’s age policy, guardian consent and supervised training."
+      "a": "Ask about the gym’s age policy, guardian consent and supervised training.",
+      "qBn": "১৮ বছরের কম হলে কি Gym join করা যাবে?",
+      "aBn": "Age policy, guardian consent এবং supervised training সম্পর্কে gym-এর কাছে জেনে নিন।"
     },
     {
       "q": "Are there joining fees?",
-      "a": "Confirm all charges and membership terms with the gym before paying."
+      "a": "Confirm all charges and membership terms with the gym before paying.",
+      "qBn": "Joining Fee কি আলাদা?",
+      "aBn": "Payment-এর আগে total fees ও membership terms confirm করুন।"
     },
     {
       "q": "Can I freeze my membership?",
-      "a": "Ask the gym about its cancellation and freeze policy."
+      "a": "Ask the gym about its cancellation and freeze policy.",
+      "qBn": "Membership freeze বা cancel করা যাবে?",
+      "aBn": "Gym-এর freeze ও cancellation policy জেনে নিন।"
     }
   ],
   "videoUrl": "",
